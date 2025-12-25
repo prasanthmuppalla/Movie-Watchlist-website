@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Movie Watchlist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-film"></i>
+                    My Movie Watchlist
+                </h1>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalMovies">0</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="watchedMovies">0</span>
+                        <span class="stat-label">Watched</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="toWatchMovies">0</span>
+                        <span class="stat-label">To Watch</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="add-movie-section">
+            <div class="add-movie-form">
+                <input type="text" id="movieTitle" placeholder="Enter movie title..." class="movie-input">
+                <input type="text" id="movieYear" placeholder="Year (optional)" class="year-input">
+                <button id="addMovieBtn" class="add-btn">
+                    <i class="fas fa-plus"></i>
+                    Add Movie
+                </button>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Movies</button>
+                <button class="filter-btn" data-filter="to-watch">To Watch</button>
+                <button class="filter-btn" data-filter="watched">Watched</button>
+            </div>
+        </div>
+
+        <div class="movies-grid" id="moviesGrid">
+            <!-- Movies will be dynamically added here -->
+        </div>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-content">
+                <i class="fas fa-popcorn"></i>
+                <h3>No movies yet!</h3>
+                <p>Add your first movie to get started</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
